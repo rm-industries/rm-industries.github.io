@@ -41,7 +41,7 @@
     "@astrojs/sitemap": "^3.7.6",
     "@fontsource/fira-code": "^5.3.0",
     "@fontsource/fira-sans": "^5.3.0",
-    "@rm-industries/content-model": "1.1.13",
+    "@rm-industries/content-model": "1.1.14",
     "@sveltia/cms": "0.268.0",
     "astro": "^7.4.13"
   },
