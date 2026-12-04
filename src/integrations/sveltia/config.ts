@@ -5,7 +5,7 @@ import { contentModels } from '../../config/content-models/registry.ts';
 import { cmsBranding } from '../../config/site.ts';
 import { resolveSiteHref } from '../../lib/paths.ts';
 
-export const sveltiaConfig = {
+const config = {
   load_config_file: false,
   app_title: cmsBranding.appTitle,
   logo: { src: resolveSiteHref('/favicon.svg') },
@@ -27,3 +27,6 @@ export const sveltiaConfig = {
   output: { omit_empty_optional_fields: true },
   collections: contentModels.map((model) => createSveltiaCollection(model)),
 } satisfies CmsConfig;
+
+// Sveltia validates JSON data and rejects undefined properties from the content-model adapter.
+export const sveltiaConfig = JSON.parse(JSON.stringify(config)) as typeof config;

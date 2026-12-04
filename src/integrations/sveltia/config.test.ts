@@ -30,6 +30,6 @@ test('exposes tags as a default-empty list derived from the article model', () =
   });
 });
 
-test('serializes the generated configuration', () => {
-  expect(() => JSON.stringify(sveltiaConfig)).not.toThrow();
+test('omits undefined values from the configuration passed to Sveltia', () => {
+  expect(sveltiaConfig).toStrictEqual(JSON.parse(JSON.stringify(sveltiaConfig)));
 });
