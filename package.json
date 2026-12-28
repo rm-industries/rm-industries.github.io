@@ -68,6 +68,18 @@
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
+  "overrides": {
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "6.1.6"
+    },
+    "micromark-extension-math": {
+      "katex": "0.18.2"
+    },
+    "svgo": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0"
+    }
+  },
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || ^26.0.0",
     "npm": "^10.9.0 || ^11.0.0"

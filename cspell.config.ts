@@ -12,6 +12,7 @@ export default defineConfig({
     'fontsource',
     'GHSA',
     'Headstamp',
+    'katex',
     'labelledby',
     'lhci',
     'lighthouseci',
