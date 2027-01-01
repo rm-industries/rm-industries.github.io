@@ -1,7 +1,8 @@
-# Forge site
+# RM Industries website
 
-This directory is a standalone Astro project and is intentionally excluded from
-the parent npm workspace. Install and run all commands from this directory.
+This repository powers [www.rm-industries.com](https://www.rm-industries.com/),
+where we introduce Etch, Forge, and Headstamp. The site uses Astro and
+[Forge](https://www.rm-industries.com/forge/docs/getting-started/).
 
 Install dependencies with `npm ci`, then use the local scripts below. Every
 command resolves tools from this project's dependencies; no global installation
